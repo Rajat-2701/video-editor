@@ -1,0 +1,85 @@
+{
+  "name": "DevShift",
+  "displayName": "DEVSHIFT",
+  "slug": "devshift",
+  "tagline": "Build smarter. Code better. Work with AI.",
+  "platform": "YouTube Shorts",
+  "publishTime": "8:30 PM IST",
+  "audience": "Working developers who want to improve productivity using AI.",
+  "language": "Natural Hindi voiceover with Hinglish/English technical captions.",
+  "visualIdentity": "Modern, minimal, technical, premium and clean.",
+  "contentFocus": [
+    "AI coding assistants and coding agents",
+    "Claude Code, Cursor, ChatGPT and developer tools",
+    "React, Next.js, Node.js and full-stack development",
+    "Debugging and code review",
+    "AI-assisted development workflows",
+    "Developer productivity and automation",
+    "Code quality, architecture and engineering practices",
+    "Useful AI ecosystem updates"
+  ],
+  "cta": {
+    "badge": "SUBSCRIBE TO DEVSHIFT",
+    "spoken": "follow karein DevShift",
+    "captionLines": [
+      "Build smarter. Code better.",
+      "Follow *DevShift*"
+    ]
+  },
+  "subscribeCta": {
+    "enabled": true,
+    "audioFile": "assets/voiceover/devshift_standard_cta_bunty.mp3",
+    "spokenLine": "ऐसे ही और वीडियोज़ के लिए DevShift को सब्सक्राइब करें। Bell icon दबाना ना भूलें।",
+    "durationSec": 5.329,
+    "minDurationSec": 2.5,
+    "maxDurationSec": 8.0,
+    "autoAppendAudio": true,
+    "sfx": {
+      "subscribeClick": {
+        "file": "assets/sfx/subscribe_click.mp3",
+        "normalizedOffset": 0.51,
+        "offsetSec": 2.718,
+        "volume": 0.28
+      },
+      "bellNotification": {
+        "file": "assets/sfx/bell_notification.mp3",
+        "normalizedOffset": 0.79,
+        "offsetSec": 4.210,
+        "volume": 0.18
+      }
+    }
+  },
+  "format": {
+    "aspectRatio": "9:16",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "codec": "h264",
+    "audioCodec": "aac",
+    "targetLufs": -14,
+    "targetDurationSec": [45, 60]
+  },
+  "voiceover": {
+    "provider": "elevenlabs",
+    "voiceName": "Bunty",
+    "voiceId": "FZkK3TvQ0pjyDmT8fzIW",
+    "neverFallbackToOtherTts": true
+  },
+  "typography": {
+    "display": "Geist, Inter, -apple-system, BlinkMacSystemFont, sans-serif",
+    "body": "Inter, Geist, -apple-system, BlinkMacSystemFont, sans-serif",
+    "mono": "JetBrains Mono, ui-monospace, monospace"
+  },
+  "palette": {
+    "bg": "#0B0D12",
+    "surface": "#131722",
+    "border": "#262D3F",
+    "text": "#F8FAFC",
+    "muted": "#A1A8B8",
+    "accent": "#2DD4BF",
+    "secondary": "#8B5CF6",
+    "gold": "#2DD4BF",
+    "blue": "#8B5CF6",
+    "green": "#2DD4BF"
+  }
+}

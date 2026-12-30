@@ -1,0 +1,180 @@
+{
+  "title": "Alignment Validation Sample",
+  "brand": "Rajat Builds",
+  "voice": "Validation Sample (Read-Only)",
+  "voiceId": "validation-only",
+  "masterSource": "/Users/rajatchugh/Documents/video-editor/archive/v1-stickman-threejs/audio/beats/beat_01_hook.mp3",
+  "masterSourceSha256": "c4876f8de6d9f141d4fa741cddc5eec7135fd2941fff9b486dd5cd72fb3e2b9f",
+  "originalUnchanged": true,
+  "alignmentEngine": "faster-whisper (base, lang=hi)",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "totalDuration": 5.376,
+  "transcript": "AI-tùng सेजूच नही बहलता, चस चका मतलव लपही नही ब्ता",
+  "alignmentStats": {
+    "wordCount": 11,
+    "missingTimestampsSkipped": 0,
+    "clampedToDuration": 0,
+    "monotonicAdjustments": 0,
+    "avgProbability": 0.405,
+    "minProbability": 0.0596,
+    "lowConfidenceCount": 10,
+    "lowConfidenceWords": [
+      {
+        "index": 0,
+        "text": "AI",
+        "start": 0.0,
+        "probability": 0.5869
+      },
+      {
+        "index": 1,
+        "text": "tùng",
+        "start": 0.38,
+        "probability": 0.0596
+      },
+      {
+        "index": 2,
+        "text": "सेजूच",
+        "start": 0.68,
+        "probability": 0.324
+      },
+      {
+        "index": 3,
+        "text": "नही",
+        "start": 1.16,
+        "probability": 0.3665
+      },
+      {
+        "index": 4,
+        "text": "बहलता",
+        "start": 1.46,
+        "probability": 0.3963
+      },
+      {
+        "index": 5,
+        "text": "चस",
+        "start": 2.46,
+        "probability": 0.1325
+      },
+      {
+        "index": 6,
+        "text": "चका",
+        "start": 3.02,
+        "probability": 0.3437
+      },
+      {
+        "index": 7,
+        "text": "मतलव",
+        "start": 3.46,
+        "probability": 0.5279
+      },
+      {
+        "index": 8,
+        "text": "लपही",
+        "start": 3.86,
+        "probability": 0.3262
+      },
+      {
+        "index": 10,
+        "text": "ब्ता",
+        "start": 4.18,
+        "probability": 0.5211
+      }
+    ],
+    "monotonicVerified": true,
+    "withinDurationVerified": true
+  },
+  "warnings": [],
+  "scenes": [],
+  "words": [
+    {
+      "index": 0,
+      "text": "AI",
+      "raw": "AI",
+      "start": 0.0,
+      "end": 0.38,
+      "probability": 0.5869
+    },
+    {
+      "index": 1,
+      "text": "tùng",
+      "raw": "-tùng",
+      "start": 0.38,
+      "end": 0.68,
+      "probability": 0.0596
+    },
+    {
+      "index": 2,
+      "text": "सेजूच",
+      "raw": "सेजूच",
+      "start": 0.68,
+      "end": 1.16,
+      "probability": 0.324
+    },
+    {
+      "index": 3,
+      "text": "नही",
+      "raw": "नही",
+      "start": 1.16,
+      "end": 1.46,
+      "probability": 0.3665
+    },
+    {
+      "index": 4,
+      "text": "बहलता",
+      "raw": "बहलता,",
+      "start": 1.46,
+      "end": 1.9,
+      "probability": 0.3963
+    },
+    {
+      "index": 5,
+      "text": "चस",
+      "raw": "चस",
+      "start": 2.46,
+      "end": 3.02,
+      "probability": 0.1325
+    },
+    {
+      "index": 6,
+      "text": "चका",
+      "raw": "चका",
+      "start": 3.02,
+      "end": 3.46,
+      "probability": 0.3437
+    },
+    {
+      "index": 7,
+      "text": "मतलव",
+      "raw": "मतलव",
+      "start": 3.46,
+      "end": 3.86,
+      "probability": 0.5279
+    },
+    {
+      "index": 8,
+      "text": "लपही",
+      "raw": "लपही",
+      "start": 3.86,
+      "end": 3.98,
+      "probability": 0.3262
+    },
+    {
+      "index": 9,
+      "text": "नही",
+      "raw": "नही",
+      "start": 3.98,
+      "end": 4.18,
+      "probability": 0.87
+    },
+    {
+      "index": 10,
+      "text": "ब्ता",
+      "raw": "ब्ता",
+      "start": 4.18,
+      "end": 4.52,
+      "probability": 0.5211
+    }
+  ]
+}

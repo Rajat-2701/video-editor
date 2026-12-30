@@ -1,0 +1,85 @@
+{
+  "episodeId": "devshift_ep_template",
+  "title": "Episode Title",
+  "brandConfig": "config/brand.json",
+  "brand": "DevShift",
+  "workflow": {
+    "topic": "",
+    "whyItMatters": "",
+    "hook": "",
+    "screenRecordingRequirements": [],
+    "editingNotes": "",
+    "publishTarget": "YouTube Shorts — 8:30 PM IST"
+  },
+  "youtube": {
+    "title": "",
+    "description": "",
+    "hashtags": ["#DevShift", "#AICoding", "#Developers", "#YouTubeShorts"]
+  },
+  "format": {
+    "aspectRatio": "9:16",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "codec": "h264",
+    "audioCodec": "aac",
+    "targetLufs": -14
+  },
+  "voiceover": {
+    "provider": "elevenlabs",
+    "voiceName": "Bunty",
+    "voiceId": "FZkK3TvQ0pjyDmT8fzIW",
+    "masterFile": "assets/voiceover/master.mp3",
+    "neverFallbackToOtherTts": true,
+    "approved": false
+  },
+  "approvalGates": {
+    "scriptApproved": false,
+    "storyboardApproved": false,
+    "voiceoverApproved": false,
+    "qaApproved": false,
+    "finalRenderApproved": false
+  },
+  "subscribeCta": {
+    "enabled": true,
+    "audioFile": "assets/voiceover/devshift_standard_cta_bunty.mp3",
+    "durationSec": 5.329,
+    "sfx": {
+      "subscribeClick": "assets/sfx/subscribe_click.mp3",
+      "bellNotification": "assets/sfx/bell_notification.mp3"
+    }
+  },
+  "tracks": {
+    "scenes": [
+      {
+        "id": "beat_01_hook",
+        "label": "HOOK",
+        "start": 0.0,
+        "end": 4.0,
+        "layerType": "screen_recording",
+        "source": "assets/screen-recordings/sample.mp4",
+        "windowTitle": "terminal — devshift",
+        "transitionIn": "cut",
+        "captionLines": ["First *highlighted* line", "second short line"],
+        "sfx": [
+          { "type": "low_hit", "offset": 0.04, "gain": 0.28 }
+        ]
+      }
+    ],
+    "music": {
+      "enabled": true,
+      "source": "procedural_tech_bed",
+      "bpm": 108,
+      "volume": 0.16,
+      "duckUnderVoiceover": true
+    }
+  },
+  "qualityChecklist": [
+    "Practical takeaway applicable to real development work",
+    "No unsupported claims or fake IDE/terminal outputs",
+    "Real ElevenLabs Bunty master audio untouched",
+    "Captions verified against approved Hinglish script",
+    "1080x1920, 30 FPS, yuv420p, BT.709, -14 LUFS target",
+    "validate_brand.py passes with 0 stale references"
+  ]
+}

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 200" width="880" height="200" role="img" aria-label="DevShift — Build smarter. Code better. Work with AI.">
+  <defs>
+    <linearGradient id="dsGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2DD4BF"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Deep charcoal container -->
+  <rect width="880" height="200" rx="28" fill="#0B0D12"/>
+
+  <!-- Geometric D / coding shift symbol -->
+  <g transform="translate(44, 36)">
+    <rect width="128" height="128" rx="28" fill="#131722" stroke="#262D3F" stroke-width="2.5"/>
+    <!-- Left vertical stem of geometric D -->
+    <rect x="30" y="30" width="12" height="68" rx="6" fill="#F8FAFC"/>
+    <!-- Forward coding chevron forming the curved bowl of D -->
+    <path d="M52 34 H66 C86 34 98 46 98 64 C98 82 86 94 66 94 H52" fill="none" stroke="url(#dsGrad)" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Inner terminal shift prompt '>' -->
+    <path d="M58 53 L71 64 L58 75" fill="none" stroke="#2DD4BF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Wordmark -->
+  <text x="206" y="96" fill="#F8FAFC" font-family="Geist, Inter, -apple-system, sans-serif" font-size="60" font-weight="800" letter-spacing="-0.02em">Dev<tspan fill="#2DD4BF">Shift</tspan></text>
+
+  <!-- Tagline -->
+  <text x="208" y="138" fill="#A1A8B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="21" font-weight="600" letter-spacing="0.06em">BUILD SMARTER. CODE BETTER. WORK WITH AI.</text>
+</svg>

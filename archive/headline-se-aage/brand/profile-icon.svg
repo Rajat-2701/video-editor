@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Headline Se Aage Profile Icon">
+  <defs>
+    <linearGradient id="hsaIconGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3882F6"/>
+      <stop offset="100%" stop-color="#FFB347"/>
+    </linearGradient>
+    <radialGradient id="hsaBgGlow" cx="50%" cy="38%" r="62%">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Outer square safe canvas (works cleanly in circle or rounded-square crops) -->
+  <rect width="512" height="512" rx="96" fill="url(#hsaBgGlow)"/>
+  <rect x="20" y="20" width="472" height="472" rx="80" fill="none" stroke="#334155" stroke-width="6"/>
+
+  <!-- Centered Editorial Mark: Three layered context bars + forward chevron -->
+  <g transform="translate(106, 128)">
+    <!-- Bar 1: Headline -->
+    <rect x="0" y="24" width="166" height="32" rx="16" fill="#94A3B8" opacity="0.72"/>
+    <!-- Bar 2: Facts -->
+    <rect x="0" y="108" width="134" height="32" rx="16" fill="#3882F6"/>
+    <!-- Bar 3: Context -->
+    <rect x="0" y="192" width="186" height="32" rx="16" fill="#FFB347"/>
+    <!-- Forward chevron ("Se Aage" — beyond the headline) -->
+    <path d="M214 26 L296 124 L214 222" fill="none" stroke="url(#hsaIconGrad)" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

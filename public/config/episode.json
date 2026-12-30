@@ -1,0 +1,184 @@
+{
+  "episodeId": "devshift_ep01",
+  "title": "AI Won't Replace Developers — But It Will Change How We Code",
+  "brandConfig": "config/brand.json",
+  "timingsFile": "./audio/devshift_ep01_timings.json",
+  "brand": "DevShift",
+  "workflow": {
+    "topic": "AI won't replace developers, but developers who use AI effectively will have an advantage.",
+    "whyItMatters": "Working developers need to shift from manual boilerplate writing to high-leverage architecture, debugging, code review, and AI-assisted workflows.",
+    "hook": "AI se developers ki jobs khatam nahi ho rahi…",
+    "storyboardFile": "config/devshift_ep01_storyboard.md",
+    "screenRecordingRequirements": [],
+    "editingNotes": "Modern minimal dark-charcoal technical pacing; illustrative animated IDE & PR-diff motion cards (no manual recordings required); keep all tech terms in English; no cartoons or robots.",
+    "publishTarget": "YouTube Shorts — 8:30 PM IST"
+  },
+  "youtube": {
+    "title": "AI Won't Replace Developers — But It Will Change How We Code",
+    "description": "AI coding tools are changing daily software development — from boilerplate and debugging to code review and shipping faster. Build smarter. Code better. Work with AI. — DevShift",
+    "hashtags": ["#DevShift", "#AICoding", "#SoftwareEngineering", "#Developers", "#YouTubeShorts", "#CodingWithAI"]
+  },
+  "format": {
+    "aspectRatio": "9:16",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "codec": "h264",
+    "audioCodec": "aac",
+    "targetLufs": -14
+  },
+  "voiceover": {
+    "provider": "elevenlabs",
+    "voiceName": "Bunty",
+    "voiceId": "FZkK3TvQ0pjyDmT8fzIW",
+    "masterFile": "assets/voiceover/devshift_ep01_bunty.mp3",
+    "neverFallbackToOtherTts": true,
+    "approved": true
+  },
+  "approvalGates": {
+    "scriptApproved": true,
+    "storyboardApproved": true,
+    "voiceoverApproved": true,
+    "qaApproved": true,
+    "finalRenderApproved": true
+  },
+  "tracks": {
+    "scenes": [
+      {
+        "id": "ep01_s01_hook",
+        "label": "HOOK",
+        "start": 0.0,
+        "end": 2.76,
+        "layerType": "motion",
+        "motionType": "hero_hook",
+        "kicker": "DEVSHIFT · EP01",
+        "title": "AI Won't Replace Developers.",
+        "accentText": "Here's what actually changes →",
+        "subtitle": "Practical AI-assisted engineering, explained simply.",
+        "transitionIn": "cut",
+        "captionLines": ["AI se developers ki *jobs*", "khatam nahi ho rahi…"],
+        "sfx": [
+          { "type": "low_hit", "offset": 0.04, "gain": 0.26 }
+        ]
+      },
+      {
+        "id": "ep01_s02_shift",
+        "label": "THE SHIFT",
+        "start": 2.76,
+        "end": 7.25,
+        "layerType": "motion",
+        "motionType": "comparison_card",
+        "kicker": "THE REAL SHIFT",
+        "title": "Developer Advantage",
+        "leftLabel": "MANUAL-ONLY",
+        "leftValue": "SAME SPEED",
+        "leftSub": "Repetitive boilerplate & lookups",
+        "rightLabel": "AI-ASSISTED",
+        "rightValue": "GROWING EDGE",
+        "rightSub": "Faster drafts · Focused review",
+        "transitionIn": "fade",
+        "captionLines": ["AI use karne wale *developers*", "ka *advantage* badh raha hai"],
+        "sfx": [
+          { "type": "whoosh", "offset": 0.0, "gain": 0.2 }
+        ]
+      },
+      {
+        "id": "ep01_s03_ide_ai",
+        "label": "IDE + AI",
+        "start": 7.25,
+        "end": 16.30,
+        "layerType": "motion",
+        "motionType": "ide_ai_demo",
+        "filename": "profile.service.ts",
+        "transitionIn": "fade",
+        "captionLines": ["Understand code, find *bugs*,", "suggest *fixes* & build features"],
+        "sfx": [
+          { "type": "click", "offset": 0.3, "gain": 0.18 },
+          { "type": "pop", "offset": 2.9, "gain": 0.16 },
+          { "type": "pop", "offset": 5.4, "gain": 0.16 }
+        ]
+      },
+      {
+        "id": "ep01_s04_problem",
+        "label": "THE PROBLEM",
+        "start": 16.30,
+        "end": 22.00,
+        "layerType": "motion",
+        "motionType": "alert_card",
+        "kicker": "WATCH OUT",
+        "title": "AI-generated code ≠ always correct or secure",
+        "subtitle": "Always inspect logic, edge cases & security before shipping.",
+        "transitionIn": "cut",
+        "captionLines": ["AI-generated code hamesha", "*correct* ya *secure* nahi hota"],
+        "sfx": [
+          { "type": "click", "offset": 0.25, "gain": 0.18 }
+        ]
+      },
+      {
+        "id": "ep01_s05_review",
+        "label": "CODE REVIEW",
+        "start": 22.00,
+        "end": 29.66,
+        "layerType": "motion",
+        "motionType": "code_review_diff",
+        "filename": "PR Diff · auth.middleware.ts",
+        "transitionIn": "fade",
+        "captionLines": ["Code ko samajhna, *review* karna,", "aur sahi *decisions* lena"],
+        "sfx": [
+          { "type": "whoosh", "offset": 0.0, "gain": 0.18 },
+          { "type": "pop", "offset": 2.4, "gain": 0.16 },
+          { "type": "chime", "offset": 5.1, "gain": 0.16 }
+        ]
+      },
+      {
+        "id": "ep01_s06_advantage",
+        "label": "TAKEAWAY",
+        "start": 29.66,
+        "end": 35.81,
+        "layerType": "motion",
+        "motionType": "checklist_card",
+        "kicker": "THE FUTURE",
+        "title": "Use AI Smartly, Not Blindly",
+        "items": [
+          { "label": "Don't Follow Blindly", "meta": "VERIFY OUTPUTS", "status": "done" },
+          { "label": "Review & Understand Code", "meta": "SECURITY & LOGIC", "status": "done" },
+          { "label": "Make the Right Decisions", "meta": "DEVELOPER EDGE", "status": "done" }
+        ],
+        "transitionIn": "fade",
+        "captionLines": ["AI ko *blindly* follow nahi —", "*smartly* use karo"],
+        "sfx": [
+          { "type": "chime", "offset": 0.25, "gain": 0.2 }
+        ]
+      },
+      {
+        "id": "ep01_s07_outro",
+        "label": "DEVSHIFT",
+        "start": 35.81,
+        "end": 40.986,
+        "layerType": "motion",
+        "motionType": "outro_card",
+        "transitionIn": "fade",
+        "captionLines": ["Welcome to *DevShift*", "Build smarter. Code better."],
+        "sfx": [
+          { "type": "pop", "offset": 0.15, "gain": 0.18 },
+          { "type": "chime", "offset": 3.5, "gain": 0.22 }
+        ]
+      }
+    ],
+    "music": {
+      "enabled": true,
+      "source": "procedural_tech_bed",
+      "bpm": 108,
+      "volume": 0.16,
+      "duckUnderVoiceover": true
+    }
+  },
+  "qualityChecklist": [
+    "Approved DevShift EP01 voiceover script locked verbatim",
+    "Real ElevenLabs Bunty MP3/WAV placed in assets/voiceover/devshift_ep01_bunty.mp3",
+    "Authentic IDE, terminal, and code-review recordings supplied (zero fabricated UI)",
+    "Captions verified against approved Hinglish script",
+    "1080x1920, 30 FPS, yuv420p, BT.709, -14 LUFS target",
+    "validate_brand.py passes with 0 stale references"
+  ]
+}

@@ -1,0 +1,1388 @@
+{
+  "title": "India-Canada CEPA Trade Deal Explained",
+  "brand": "Rajat Builds",
+  "voice": "ElevenLabs Bunty",
+  "voiceId": "FZkK3TvQ0pjyDmT8fzIW",
+  "masterSource": "/Users/rajatchugh/Documents/video-editor/assets/voiceover/voice_preview_bunty - punchy, crisp and reel king.mp3",
+  "masterSourceSha256": "34ad9fd91727d656820fa21e5b80691889977c789740ed16ba05602bc3cb81f6",
+  "originalUnchanged": true,
+  "alignmentEngine": "faster-whisper (small, lang=hi)",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "totalDuration": 59.951,
+  "transcript": "India aur Canada ke beech ek major trade deal ko lekar buddhi development hui hai. Lekin, exactly hua kya hai? 12 December 2026 ko, dono countries ne Comprehensive Economic Partnership Agreement, yani, CEPA ki negotiations complete kar li. Is agreement mein, textiles, footwear, jewellery, agriculture, energy, aur IT services jaisi sectors kabar kye gaye hain. Dono countries ka target hai ki 2030 tak bilateral trade 70 billion Canadian dollars tak paachaya jai. Lekin, yaha ek important baat samajna zaroori hai. Negotiations complete hua ne ka matlab yeh nahi ki agreement officially implement bhi ho gaya hai. Abhi formal signing baaki hai. Jis ke liye 2027 ka target ha gaya hai. Matlab deal ki negotiations complete hai. Lekin actual agreement abhi force mein nahi aaya hai. Aisi hi important updates aur interesting facts ko simple language mein samajne ke liye follow kar hain Rajat Bills.",
+  "alignmentStats": {
+    "wordCount": 144,
+    "missingTimestampsSkipped": 0,
+    "clampedToDuration": 0,
+    "monotonicAdjustments": 0,
+    "avgProbability": 0.768,
+    "minProbability": 0.023,
+    "lowConfidenceCount": 34,
+    "lowConfidenceWords": [
+      {
+        "index": 0,
+        "text": "India",
+        "start": 0.0,
+        "probability": 0.0234
+      },
+      {
+        "index": 1,
+        "text": "aur",
+        "start": 0.3,
+        "probability": 0.023
+      },
+      {
+        "index": 11,
+        "text": "buddhi",
+        "start": 3.38,
+        "probability": 0.5673
+      },
+      {
+        "index": 13,
+        "text": "hui",
+        "start": 4.16,
+        "probability": 0.5899
+      },
+      {
+        "index": 16,
+        "text": "exactly",
+        "start": 5.58,
+        "probability": 0.4394
+      },
+      {
+        "index": 20,
+        "text": "12",
+        "start": 7.54,
+        "probability": 0.5288
+      },
+      {
+        "index": 21,
+        "text": "December",
+        "start": 7.9,
+        "probability": 0.2948
+      },
+      {
+        "index": 22,
+        "text": "2026",
+        "start": 8.32,
+        "probability": 0.5813
+      },
+      {
+        "index": 24,
+        "text": "dono",
+        "start": 9.78,
+        "probability": 0.4865
+      },
+      {
+        "index": 38,
+        "text": "Is",
+        "start": 17.26,
+        "probability": 0.5149
+      },
+      {
+        "index": 40,
+        "text": "mein",
+        "start": 17.9,
+        "probability": 0.4942
+      },
+      {
+        "index": 49,
+        "text": "jaisi",
+        "start": 23.42,
+        "probability": 0.4513
+      },
+      {
+        "index": 51,
+        "text": "kabar",
+        "start": 24.1,
+        "probability": 0.5105
+      },
+      {
+        "index": 52,
+        "text": "kye",
+        "start": 24.46,
+        "probability": 0.3825
+      },
+      {
+        "index": 53,
+        "text": "gaye",
+        "start": 24.64,
+        "probability": 0.5783
+      },
+      {
+        "index": 55,
+        "text": "Dono",
+        "start": 24.98,
+        "probability": 0.233
+      },
+      {
+        "index": 56,
+        "text": "countries",
+        "start": 25.88,
+        "probability": 0.354
+      },
+      {
+        "index": 61,
+        "text": "2030",
+        "start": 27.22,
+        "probability": 0.5731
+      },
+      {
+        "index": 65,
+        "text": "70",
+        "start": 29.52,
+        "probability": 0.3248
+      },
+      {
+        "index": 67,
+        "text": "Canadian",
+        "start": 30.78,
+        "probability": 0.5411
+      },
+      {
+        "index": 71,
+        "text": "jai",
+        "start": 32.2,
+        "probability": 0.2344
+      },
+      {
+        "index": 73,
+        "text": "yaha",
+        "start": 33.72,
+        "probability": 0.5295
+      },
+      {
+        "index": 82,
+        "text": "hua",
+        "start": 37.66,
+        "probability": 0.0499
+      },
+      {
+        "index": 83,
+        "text": "ne",
+        "start": 37.96,
+        "probability": 0.32
+      },
+      {
+        "index": 86,
+        "text": "yeh",
+        "start": 38.4,
+        "probability": 0.5817
+      },
+      {
+        "index": 102,
+        "text": "ke",
+        "start": 44.16,
+        "probability": 0.5413
+      },
+      {
+        "index": 104,
+        "text": "2027",
+        "start": 44.52,
+        "probability": 0.5856
+      },
+      {
+        "index": 107,
+        "text": "ha",
+        "start": 46.0,
+        "probability": 0.146
+      },
+      {
+        "index": 125,
+        "text": "Aisi",
+        "start": 52.86,
+        "probability": 0.0839
+      },
+      {
+        "index": 127,
+        "text": "important",
+        "start": 54.06,
+        "probability": 0.4136
+      },
+      {
+        "index": 139,
+        "text": "follow",
+        "start": 58.04,
+        "probability": 0.5873
+      },
+      {
+        "index": 140,
+        "text": "kar",
+        "start": 58.48,
+        "probability": 0.3773
+      },
+      {
+        "index": 141,
+        "text": "hain",
+        "start": 58.74,
+        "probability": 0.4919
+      },
+      {
+        "index": 143,
+        "text": "Bills",
+        "start": 59.32,
+        "probability": 0.5705
+      }
+    ],
+    "monotonicVerified": true,
+    "withinDurationVerified": true
+  },
+  "warnings": [],
+  "scenes": [],
+  "words": [
+    {
+      "index": 0,
+      "text": "India",
+      "raw": "India",
+      "start": 0.0,
+      "end": 0.3,
+      "probability": 0.0234
+    },
+    {
+      "index": 1,
+      "text": "aur",
+      "raw": "aur",
+      "start": 0.3,
+      "end": 0.64,
+      "probability": 0.023
+    },
+    {
+      "index": 2,
+      "text": "Canada",
+      "raw": "Canada",
+      "start": 0.64,
+      "end": 0.98,
+      "probability": 0.9513
+    },
+    {
+      "index": 3,
+      "text": "ke",
+      "raw": "ke",
+      "start": 0.98,
+      "end": 1.24,
+      "probability": 0.7753
+    },
+    {
+      "index": 4,
+      "text": "beech",
+      "raw": "beech",
+      "start": 1.24,
+      "end": 1.62,
+      "probability": 0.7478
+    },
+    {
+      "index": 5,
+      "text": "ek",
+      "raw": "ek",
+      "start": 1.62,
+      "end": 1.92,
+      "probability": 0.8144
+    },
+    {
+      "index": 6,
+      "text": "major",
+      "raw": "major",
+      "start": 1.92,
+      "end": 2.38,
+      "probability": 0.9232
+    },
+    {
+      "index": 7,
+      "text": "trade",
+      "raw": "trade",
+      "start": 2.38,
+      "end": 2.72,
+      "probability": 0.9817
+    },
+    {
+      "index": 8,
+      "text": "deal",
+      "raw": "deal",
+      "start": 2.72,
+      "end": 2.98,
+      "probability": 0.9859
+    },
+    {
+      "index": 9,
+      "text": "ko",
+      "raw": "ko",
+      "start": 2.98,
+      "end": 3.1,
+      "probability": 0.8663
+    },
+    {
+      "index": 10,
+      "text": "lekar",
+      "raw": "lekar",
+      "start": 3.1,
+      "end": 3.38,
+      "probability": 0.6255
+    },
+    {
+      "index": 11,
+      "text": "buddhi",
+      "raw": "buddhi",
+      "start": 3.38,
+      "end": 3.84,
+      "probability": 0.5673
+    },
+    {
+      "index": 12,
+      "text": "development",
+      "raw": "development",
+      "start": 3.84,
+      "end": 4.16,
+      "probability": 0.9461
+    },
+    {
+      "index": 13,
+      "text": "hui",
+      "raw": "hui",
+      "start": 4.16,
+      "end": 4.52,
+      "probability": 0.5899
+    },
+    {
+      "index": 14,
+      "text": "hai",
+      "raw": "hai.",
+      "start": 4.52,
+      "end": 4.64,
+      "probability": 0.9099
+    },
+    {
+      "index": 15,
+      "text": "Lekin",
+      "raw": "Lekin,",
+      "start": 5.08,
+      "end": 5.4,
+      "probability": 0.8743
+    },
+    {
+      "index": 16,
+      "text": "exactly",
+      "raw": "exactly",
+      "start": 5.58,
+      "end": 5.98,
+      "probability": 0.4394
+    },
+    {
+      "index": 17,
+      "text": "hua",
+      "raw": "hua",
+      "start": 5.98,
+      "end": 6.48,
+      "probability": 0.9063
+    },
+    {
+      "index": 18,
+      "text": "kya",
+      "raw": "kya",
+      "start": 6.48,
+      "end": 6.64,
+      "probability": 0.9437
+    },
+    {
+      "index": 19,
+      "text": "hai",
+      "raw": "hai?",
+      "start": 6.64,
+      "end": 6.8,
+      "probability": 0.9512
+    },
+    {
+      "index": 20,
+      "text": "12",
+      "raw": "12",
+      "start": 7.54,
+      "end": 7.9,
+      "probability": 0.5288
+    },
+    {
+      "index": 21,
+      "text": "December",
+      "raw": "December",
+      "start": 7.9,
+      "end": 8.32,
+      "probability": 0.2948
+    },
+    {
+      "index": 22,
+      "text": "2026",
+      "raw": "2026",
+      "start": 8.32,
+      "end": 9.2,
+      "probability": 0.5813
+    },
+    {
+      "index": 23,
+      "text": "ko",
+      "raw": "ko,",
+      "start": 9.2,
+      "end": 9.54,
+      "probability": 0.9679
+    },
+    {
+      "index": 24,
+      "text": "dono",
+      "raw": "dono",
+      "start": 9.78,
+      "end": 10.06,
+      "probability": 0.4865
+    },
+    {
+      "index": 25,
+      "text": "countries",
+      "raw": "countries",
+      "start": 10.06,
+      "end": 10.32,
+      "probability": 0.9043
+    },
+    {
+      "index": 26,
+      "text": "ne",
+      "raw": "ne",
+      "start": 10.32,
+      "end": 10.64,
+      "probability": 0.9223
+    },
+    {
+      "index": 27,
+      "text": "Comprehensive",
+      "raw": "Comprehensive",
+      "start": 10.64,
+      "end": 11.48,
+      "probability": 0.6834
+    },
+    {
+      "index": 28,
+      "text": "Economic",
+      "raw": "Economic",
+      "start": 11.48,
+      "end": 11.98,
+      "probability": 0.9653
+    },
+    {
+      "index": 29,
+      "text": "Partnership",
+      "raw": "Partnership",
+      "start": 11.98,
+      "end": 12.5,
+      "probability": 0.9538
+    },
+    {
+      "index": 30,
+      "text": "Agreement",
+      "raw": "Agreement,",
+      "start": 12.5,
+      "end": 13.04,
+      "probability": 0.9699
+    },
+    {
+      "index": 31,
+      "text": "yani",
+      "raw": "yani,",
+      "start": 13.42,
+      "end": 13.68,
+      "probability": 0.8292
+    },
+    {
+      "index": 32,
+      "text": "CEPA",
+      "raw": "CEPA",
+      "start": 14.1,
+      "end": 15.18,
+      "probability": 0.7921
+    },
+    {
+      "index": 33,
+      "text": "ki",
+      "raw": "ki",
+      "start": 15.18,
+      "end": 15.28,
+      "probability": 0.8624
+    },
+    {
+      "index": 34,
+      "text": "negotiations",
+      "raw": "negotiations",
+      "start": 15.28,
+      "end": 15.74,
+      "probability": 0.6725
+    },
+    {
+      "index": 35,
+      "text": "complete",
+      "raw": "complete",
+      "start": 15.74,
+      "end": 16.34,
+      "probability": 0.6701
+    },
+    {
+      "index": 36,
+      "text": "kar",
+      "raw": "kar",
+      "start": 16.34,
+      "end": 16.62,
+      "probability": 0.6445
+    },
+    {
+      "index": 37,
+      "text": "li",
+      "raw": "li.",
+      "start": 16.62,
+      "end": 16.72,
+      "probability": 0.7958
+    },
+    {
+      "index": 38,
+      "text": "Is",
+      "raw": "Is",
+      "start": 17.26,
+      "end": 17.54,
+      "probability": 0.5149
+    },
+    {
+      "index": 39,
+      "text": "agreement",
+      "raw": "agreement",
+      "start": 17.54,
+      "end": 17.9,
+      "probability": 0.9268
+    },
+    {
+      "index": 40,
+      "text": "mein",
+      "raw": "mein,",
+      "start": 17.9,
+      "end": 18.22,
+      "probability": 0.4942
+    },
+    {
+      "index": 41,
+      "text": "textiles",
+      "raw": "textiles,",
+      "start": 18.4,
+      "end": 18.96,
+      "probability": 0.8205
+    },
+    {
+      "index": 42,
+      "text": "footwear",
+      "raw": "footwear,",
+      "start": 19.32,
+      "end": 19.76,
+      "probability": 0.9453
+    },
+    {
+      "index": 43,
+      "text": "jewellery",
+      "raw": "jewellery,",
+      "start": 20.1,
+      "end": 20.56,
+      "probability": 0.7962
+    },
+    {
+      "index": 44,
+      "text": "agriculture",
+      "raw": "agriculture,",
+      "start": 20.86,
+      "end": 21.28,
+      "probability": 0.9776
+    },
+    {
+      "index": 45,
+      "text": "energy",
+      "raw": "energy,",
+      "start": 21.78,
+      "end": 22.06,
+      "probability": 0.9817
+    },
+    {
+      "index": 46,
+      "text": "aur",
+      "raw": "aur",
+      "start": 22.34,
+      "end": 22.64,
+      "probability": 0.9751
+    },
+    {
+      "index": 47,
+      "text": "IT",
+      "raw": "IT",
+      "start": 22.64,
+      "end": 22.98,
+      "probability": 0.8947
+    },
+    {
+      "index": 48,
+      "text": "services",
+      "raw": "services",
+      "start": 22.98,
+      "end": 23.42,
+      "probability": 0.9244
+    },
+    {
+      "index": 49,
+      "text": "jaisi",
+      "raw": "jaisi",
+      "start": 23.42,
+      "end": 23.8,
+      "probability": 0.4513
+    },
+    {
+      "index": 50,
+      "text": "sectors",
+      "raw": "sectors",
+      "start": 23.8,
+      "end": 24.1,
+      "probability": 0.9409
+    },
+    {
+      "index": 51,
+      "text": "kabar",
+      "raw": "kabar",
+      "start": 24.1,
+      "end": 24.46,
+      "probability": 0.5105
+    },
+    {
+      "index": 52,
+      "text": "kye",
+      "raw": "kye",
+      "start": 24.46,
+      "end": 24.64,
+      "probability": 0.3825
+    },
+    {
+      "index": 53,
+      "text": "gaye",
+      "raw": "gaye",
+      "start": 24.64,
+      "end": 24.88,
+      "probability": 0.5783
+    },
+    {
+      "index": 54,
+      "text": "hain",
+      "raw": "hain.",
+      "start": 24.88,
+      "end": 24.98,
+      "probability": 0.7206
+    },
+    {
+      "index": 55,
+      "text": "Dono",
+      "raw": "Dono",
+      "start": 24.98,
+      "end": 25.88,
+      "probability": 0.233
+    },
+    {
+      "index": 56,
+      "text": "countries",
+      "raw": "countries",
+      "start": 25.88,
+      "end": 26.14,
+      "probability": 0.354
+    },
+    {
+      "index": 57,
+      "text": "ka",
+      "raw": "ka",
+      "start": 26.14,
+      "end": 26.4,
+      "probability": 0.9351
+    },
+    {
+      "index": 58,
+      "text": "target",
+      "raw": "target",
+      "start": 26.4,
+      "end": 26.66,
+      "probability": 0.9636
+    },
+    {
+      "index": 59,
+      "text": "hai",
+      "raw": "hai",
+      "start": 26.66,
+      "end": 26.92,
+      "probability": 0.6843
+    },
+    {
+      "index": 60,
+      "text": "ki",
+      "raw": "ki",
+      "start": 26.92,
+      "end": 27.22,
+      "probability": 0.777
+    },
+    {
+      "index": 61,
+      "text": "2030",
+      "raw": "2030",
+      "start": 27.22,
+      "end": 27.68,
+      "probability": 0.5731
+    },
+    {
+      "index": 62,
+      "text": "tak",
+      "raw": "tak",
+      "start": 27.68,
+      "end": 28.36,
+      "probability": 0.7475
+    },
+    {
+      "index": 63,
+      "text": "bilateral",
+      "raw": "bilateral",
+      "start": 28.36,
+      "end": 28.86,
+      "probability": 0.8776
+    },
+    {
+      "index": 64,
+      "text": "trade",
+      "raw": "trade",
+      "start": 28.86,
+      "end": 29.52,
+      "probability": 0.9912
+    },
+    {
+      "index": 65,
+      "text": "70",
+      "raw": "70",
+      "start": 29.52,
+      "end": 30.22,
+      "probability": 0.3248
+    },
+    {
+      "index": 66,
+      "text": "billion",
+      "raw": "billion",
+      "start": 30.22,
+      "end": 30.78,
+      "probability": 0.9392
+    },
+    {
+      "index": 67,
+      "text": "Canadian",
+      "raw": "Canadian",
+      "start": 30.78,
+      "end": 31.16,
+      "probability": 0.5411
+    },
+    {
+      "index": 68,
+      "text": "dollars",
+      "raw": "dollars",
+      "start": 31.16,
+      "end": 31.62,
+      "probability": 0.9386
+    },
+    {
+      "index": 69,
+      "text": "tak",
+      "raw": "tak",
+      "start": 31.62,
+      "end": 31.76,
+      "probability": 0.8018
+    },
+    {
+      "index": 70,
+      "text": "paachaya",
+      "raw": "paachaya",
+      "start": 31.76,
+      "end": 32.2,
+      "probability": 0.649
+    },
+    {
+      "index": 71,
+      "text": "jai",
+      "raw": "jai.",
+      "start": 32.2,
+      "end": 32.46,
+      "probability": 0.2344
+    },
+    {
+      "index": 72,
+      "text": "Lekin",
+      "raw": "Lekin,",
+      "start": 32.78,
+      "end": 33.42,
+      "probability": 0.7618
+    },
+    {
+      "index": 73,
+      "text": "yaha",
+      "raw": "yaha",
+      "start": 33.72,
+      "end": 33.84,
+      "probability": 0.5295
+    },
+    {
+      "index": 74,
+      "text": "ek",
+      "raw": "ek",
+      "start": 33.84,
+      "end": 34.0,
+      "probability": 0.7371
+    },
+    {
+      "index": 75,
+      "text": "important",
+      "raw": "important",
+      "start": 34.0,
+      "end": 34.52,
+      "probability": 0.8482
+    },
+    {
+      "index": 76,
+      "text": "baat",
+      "raw": "baat",
+      "start": 34.52,
+      "end": 34.92,
+      "probability": 0.8592
+    },
+    {
+      "index": 77,
+      "text": "samajna",
+      "raw": "samajna",
+      "start": 34.92,
+      "end": 35.34,
+      "probability": 0.7674
+    },
+    {
+      "index": 78,
+      "text": "zaroori",
+      "raw": "zaroori",
+      "start": 35.34,
+      "end": 35.78,
+      "probability": 0.668
+    },
+    {
+      "index": 79,
+      "text": "hai",
+      "raw": "hai.",
+      "start": 35.78,
+      "end": 35.92,
+      "probability": 0.9602
+    },
+    {
+      "index": 80,
+      "text": "Negotiations",
+      "raw": "Negotiations",
+      "start": 36.56,
+      "end": 37.2,
+      "probability": 0.9804
+    },
+    {
+      "index": 81,
+      "text": "complete",
+      "raw": "complete",
+      "start": 37.2,
+      "end": 37.66,
+      "probability": 0.9725
+    },
+    {
+      "index": 82,
+      "text": "hua",
+      "raw": "hua",
+      "start": 37.66,
+      "end": 37.96,
+      "probability": 0.0499
+    },
+    {
+      "index": 83,
+      "text": "ne",
+      "raw": "ne",
+      "start": 37.96,
+      "end": 38.02,
+      "probability": 0.32
+    },
+    {
+      "index": 84,
+      "text": "ka",
+      "raw": "ka",
+      "start": 38.02,
+      "end": 38.12,
+      "probability": 0.6909
+    },
+    {
+      "index": 85,
+      "text": "matlab",
+      "raw": "matlab",
+      "start": 38.12,
+      "end": 38.4,
+      "probability": 0.9187
+    },
+    {
+      "index": 86,
+      "text": "yeh",
+      "raw": "yeh",
+      "start": 38.4,
+      "end": 38.72,
+      "probability": 0.5817
+    },
+    {
+      "index": 87,
+      "text": "nahi",
+      "raw": "nahi",
+      "start": 38.72,
+      "end": 38.92,
+      "probability": 0.9162
+    },
+    {
+      "index": 88,
+      "text": "ki",
+      "raw": "ki",
+      "start": 38.92,
+      "end": 39.2,
+      "probability": 0.8764
+    },
+    {
+      "index": 89,
+      "text": "agreement",
+      "raw": "agreement",
+      "start": 39.2,
+      "end": 39.58,
+      "probability": 0.9172
+    },
+    {
+      "index": 90,
+      "text": "officially",
+      "raw": "officially",
+      "start": 39.58,
+      "end": 40.16,
+      "probability": 0.9779
+    },
+    {
+      "index": 91,
+      "text": "implement",
+      "raw": "implement",
+      "start": 40.16,
+      "end": 40.66,
+      "probability": 0.845
+    },
+    {
+      "index": 92,
+      "text": "bhi",
+      "raw": "bhi",
+      "start": 40.66,
+      "end": 40.96,
+      "probability": 0.7654
+    },
+    {
+      "index": 93,
+      "text": "ho",
+      "raw": "ho",
+      "start": 40.96,
+      "end": 41.06,
+      "probability": 0.9095
+    },
+    {
+      "index": 94,
+      "text": "gaya",
+      "raw": "gaya",
+      "start": 41.06,
+      "end": 41.22,
+      "probability": 0.8096
+    },
+    {
+      "index": 95,
+      "text": "hai",
+      "raw": "hai.",
+      "start": 41.22,
+      "end": 41.38,
+      "probability": 0.951
+    },
+    {
+      "index": 96,
+      "text": "Abhi",
+      "raw": "Abhi",
+      "start": 41.96,
+      "end": 42.2,
+      "probability": 0.9186
+    },
+    {
+      "index": 97,
+      "text": "formal",
+      "raw": "formal",
+      "start": 42.2,
+      "end": 42.58,
+      "probability": 0.9483
+    },
+    {
+      "index": 98,
+      "text": "signing",
+      "raw": "signing",
+      "start": 42.58,
+      "end": 42.96,
+      "probability": 0.9821
+    },
+    {
+      "index": 99,
+      "text": "baaki",
+      "raw": "baaki",
+      "start": 42.96,
+      "end": 43.42,
+      "probability": 0.757
+    },
+    {
+      "index": 100,
+      "text": "hai",
+      "raw": "hai.",
+      "start": 43.42,
+      "end": 43.6,
+      "probability": 0.9748
+    },
+    {
+      "index": 101,
+      "text": "Jis",
+      "raw": "Jis",
+      "start": 44.02,
+      "end": 44.16,
+      "probability": 0.8534
+    },
+    {
+      "index": 102,
+      "text": "ke",
+      "raw": "ke",
+      "start": 44.16,
+      "end": 44.28,
+      "probability": 0.5413
+    },
+    {
+      "index": 103,
+      "text": "liye",
+      "raw": "liye",
+      "start": 44.28,
+      "end": 44.52,
+      "probability": 0.9811
+    },
+    {
+      "index": 104,
+      "text": "2027",
+      "raw": "2027",
+      "start": 44.52,
+      "end": 45.54,
+      "probability": 0.5856
+    },
+    {
+      "index": 105,
+      "text": "ka",
+      "raw": "ka",
+      "start": 45.54,
+      "end": 45.78,
+      "probability": 0.6567
+    },
+    {
+      "index": 106,
+      "text": "target",
+      "raw": "target",
+      "start": 45.78,
+      "end": 46.0,
+      "probability": 0.9933
+    },
+    {
+      "index": 107,
+      "text": "ha",
+      "raw": "ha",
+      "start": 46.0,
+      "end": 46.22,
+      "probability": 0.146
+    },
+    {
+      "index": 108,
+      "text": "gaya",
+      "raw": "gaya",
+      "start": 46.22,
+      "end": 46.48,
+      "probability": 0.9377
+    },
+    {
+      "index": 109,
+      "text": "hai",
+      "raw": "hai.",
+      "start": 46.48,
+      "end": 46.66,
+      "probability": 0.9834
+    },
+    {
+      "index": 110,
+      "text": "Matlab",
+      "raw": "Matlab",
+      "start": 47.14,
+      "end": 47.52,
+      "probability": 0.9738
+    },
+    {
+      "index": 111,
+      "text": "deal",
+      "raw": "deal",
+      "start": 47.52,
+      "end": 47.96,
+      "probability": 0.803
+    },
+    {
+      "index": 112,
+      "text": "ki",
+      "raw": "ki",
+      "start": 47.96,
+      "end": 48.16,
+      "probability": 0.9617
+    },
+    {
+      "index": 113,
+      "text": "negotiations",
+      "raw": "negotiations",
+      "start": 48.16,
+      "end": 48.52,
+      "probability": 0.9806
+    },
+    {
+      "index": 114,
+      "text": "complete",
+      "raw": "complete",
+      "start": 48.52,
+      "end": 49.24,
+      "probability": 0.9918
+    },
+    {
+      "index": 115,
+      "text": "hai",
+      "raw": "hai.",
+      "start": 49.24,
+      "end": 49.5,
+      "probability": 0.7689
+    },
+    {
+      "index": 116,
+      "text": "Lekin",
+      "raw": "Lekin",
+      "start": 49.86,
+      "end": 50.16,
+      "probability": 0.9861
+    },
+    {
+      "index": 117,
+      "text": "actual",
+      "raw": "actual",
+      "start": 50.16,
+      "end": 50.54,
+      "probability": 0.9064
+    },
+    {
+      "index": 118,
+      "text": "agreement",
+      "raw": "agreement",
+      "start": 50.54,
+      "end": 51.18,
+      "probability": 0.9935
+    },
+    {
+      "index": 119,
+      "text": "abhi",
+      "raw": "abhi",
+      "start": 51.18,
+      "end": 51.68,
+      "probability": 0.9847
+    },
+    {
+      "index": 120,
+      "text": "force",
+      "raw": "force",
+      "start": 51.68,
+      "end": 52.04,
+      "probability": 0.9503
+    },
+    {
+      "index": 121,
+      "text": "mein",
+      "raw": "mein",
+      "start": 52.04,
+      "end": 52.2,
+      "probability": 0.7793
+    },
+    {
+      "index": 122,
+      "text": "nahi",
+      "raw": "nahi",
+      "start": 52.2,
+      "end": 52.48,
+      "probability": 0.9756
+    },
+    {
+      "index": 123,
+      "text": "aaya",
+      "raw": "aaya",
+      "start": 52.48,
+      "end": 52.68,
+      "probability": 0.9411
+    },
+    {
+      "index": 124,
+      "text": "hai",
+      "raw": "hai.",
+      "start": 52.68,
+      "end": 52.86,
+      "probability": 0.9811
+    },
+    {
+      "index": 125,
+      "text": "Aisi",
+      "raw": "Aisi",
+      "start": 52.86,
+      "end": 53.94,
+      "probability": 0.0839
+    },
+    {
+      "index": 126,
+      "text": "hi",
+      "raw": "hi",
+      "start": 53.94,
+      "end": 54.06,
+      "probability": 0.79
+    },
+    {
+      "index": 127,
+      "text": "important",
+      "raw": "important",
+      "start": 54.06,
+      "end": 54.46,
+      "probability": 0.4136
+    },
+    {
+      "index": 128,
+      "text": "updates",
+      "raw": "updates",
+      "start": 54.46,
+      "end": 54.98,
+      "probability": 0.967
+    },
+    {
+      "index": 129,
+      "text": "aur",
+      "raw": "aur",
+      "start": 54.98,
+      "end": 55.28,
+      "probability": 0.8935
+    },
+    {
+      "index": 130,
+      "text": "interesting",
+      "raw": "interesting",
+      "start": 55.28,
+      "end": 55.66,
+      "probability": 0.9277
+    },
+    {
+      "index": 131,
+      "text": "facts",
+      "raw": "facts",
+      "start": 55.66,
+      "end": 56.14,
+      "probability": 0.9795
+    },
+    {
+      "index": 132,
+      "text": "ko",
+      "raw": "ko",
+      "start": 56.14,
+      "end": 56.3,
+      "probability": 0.9094
+    },
+    {
+      "index": 133,
+      "text": "simple",
+      "raw": "simple",
+      "start": 56.3,
+      "end": 56.7,
+      "probability": 0.896
+    },
+    {
+      "index": 134,
+      "text": "language",
+      "raw": "language",
+      "start": 56.7,
+      "end": 57.06,
+      "probability": 0.8929
+    },
+    {
+      "index": 135,
+      "text": "mein",
+      "raw": "mein",
+      "start": 57.06,
+      "end": 57.24,
+      "probability": 0.6473
+    },
+    {
+      "index": 136,
+      "text": "samajne",
+      "raw": "samajne",
+      "start": 57.24,
+      "end": 57.66,
+      "probability": 0.773
+    },
+    {
+      "index": 137,
+      "text": "ke",
+      "raw": "ke",
+      "start": 57.66,
+      "end": 57.78,
+      "probability": 0.9717
+    },
+    {
+      "index": 138,
+      "text": "liye",
+      "raw": "liye",
+      "start": 57.78,
+      "end": 58.04,
+      "probability": 0.9942
+    },
+    {
+      "index": 139,
+      "text": "follow",
+      "raw": "follow",
+      "start": 58.04,
+      "end": 58.48,
+      "probability": 0.5873
+    },
+    {
+      "index": 140,
+      "text": "kar",
+      "raw": "kar",
+      "start": 58.48,
+      "end": 58.74,
+      "probability": 0.3773
+    },
+    {
+      "index": 141,
+      "text": "hain",
+      "raw": "hain",
+      "start": 58.74,
+      "end": 58.88,
+      "probability": 0.4919
+    },
+    {
+      "index": 142,
+      "text": "Rajat",
+      "raw": "Rajat",
+      "start": 58.88,
+      "end": 59.32,
+      "probability": 0.7995
+    },
+    {
+      "index": 143,
+      "text": "Bills",
+      "raw": "Bills.",
+      "start": 59.32,
+      "end": 59.62,
+      "probability": 0.5705
+    }
+  ]
+}

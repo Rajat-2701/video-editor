@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+.venv/
+
+# Build output (regenerate with `npm run build`)
+dist/
+
+# Caches
+__pycache__/
+*.pyc
+.vite/
+
+# OS files
+.DS_Store
+
+# Secrets and local settings
+.env
+.env.*
+!.env.example
+.claude/settings.local.json

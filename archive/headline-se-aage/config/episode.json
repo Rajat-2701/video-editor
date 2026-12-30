@@ -1,0 +1,247 @@
+{
+  "episodeId": "ep01_india_canada_cepa",
+  "title": "India–Canada CEPA Trade Deal Explained",
+  "brandConfig": "config/brand.json",
+  "brand": "Headline Se Aage",
+  "format": {
+    "aspectRatio": "9:16",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "codec": "h264",
+    "audioCodec": "aac",
+    "targetLufs": -14
+  },
+  "voiceover": {
+    "provider": "elevenlabs",
+    "voiceName": "Bunty",
+    "voiceId": "FZkK3TvQ0pjyDmT8fzIW",
+    "masterFile": "assets/voiceover/ep01_headline_se_aage_bunty.mp3",
+    "neverFallbackToOtherTts": true,
+    "approved": true
+  },
+  "approvalGates": {
+    "scriptApproved": true,
+    "storyboardApproved": true,
+    "voiceoverApproved": true,
+    "finalRenderApproved": true,
+    "rebrandAudioNote": "Updated to ep01_headline_se_aage_bunty.mp3 (60.604s); spoken CTA verified as 'follow karein Headline Se Aage'."
+  },
+  "tracks": {
+    "scenes": [
+      {
+        "id": "beat_01_hook",
+        "label": "TRADE UPDATE",
+        "start": 0.0,
+        "end": 7.06,
+        "layerType": "motion",
+        "motionType": "route_hook",
+        "kicker": "INDIA ⇄ CANADA",
+        "title": "Major Trade Deal Development",
+        "subtitle": "Lekin exactly hua kya hai?",
+        "transitionIn": "cut",
+        "captionLines": [
+          "India aur Canada ke beech",
+          "*major trade deal* — hua kya hai?"
+        ],
+        "sfx": [
+          { "type": "low_hit", "offset": 0.04, "gain": 0.28 },
+          { "type": "pop", "offset": 5.05, "gain": 0.16 }
+        ]
+      },
+      {
+        "id": "beat_02_milestone",
+        "label": "12 DEC 2026",
+        "start": 7.06,
+        "end": 17.24,
+        "layerType": "motion",
+        "motionType": "milestone_card",
+        "kicker": "NEGOTIATIONS MILESTONE",
+        "date": "12 DECEMBER 2026",
+        "acronym": "CEPA",
+        "fullName": "Comprehensive Economic Partnership Agreement",
+        "badge": "NEGOTIATIONS CONCLUDED",
+        "transitionIn": "fade",
+        "captionLines": [
+          "*12 December 2026* ko *CEPA*",
+          "ki negotiations complete hui"
+        ],
+        "sfx": [
+          { "type": "whoosh", "offset": 0.0, "gain": 0.22 },
+          { "type": "chime", "offset": 6.8, "gain": 0.20 }
+        ]
+      },
+      {
+        "id": "beat_03_sectors",
+        "label": "KEY SECTORS",
+        "start": 17.24,
+        "end": 25.54,
+        "layerType": "motion",
+        "motionType": "sector_grid",
+        "kicker": "SECTORS COVERED",
+        "title": "Key Industries in CEPA",
+        "sectors": [
+          { "icon": "textiles", "label": "Textiles", "color": "#3882F6" },
+          { "icon": "footwear", "label": "Footwear", "color": "#FFB347" },
+          { "icon": "jewellery", "label": "Jewellery", "color": "#F8FAFC" },
+          { "icon": "agriculture", "label": "Agriculture", "color": "#22C55E" },
+          { "icon": "energy", "label": "Energy", "color": "#FFB347" },
+          { "icon": "it", "label": "IT Services", "color": "#3882F6" }
+        ],
+        "transitionIn": "fade",
+        "captionLines": [
+          "*Textiles, Footwear, Jewellery,*",
+          "Agriculture, Energy & *IT Services*"
+        ],
+        "sfx": [
+          { "type": "click", "offset": 1.35, "gain": 0.16 },
+          { "type": "click", "offset": 2.25, "gain": 0.16 },
+          { "type": "click", "offset": 3.05, "gain": 0.16 },
+          { "type": "click", "offset": 3.80, "gain": 0.16 },
+          { "type": "click", "offset": 4.70, "gain": 0.16 },
+          { "type": "click", "offset": 5.55, "gain": 0.16 }
+        ]
+      },
+      {
+        "id": "beat_04_target",
+        "label": "2030 TARGET",
+        "start": 25.54,
+        "end": 33.05,
+        "layerType": "motion",
+        "motionType": "kpi_card",
+        "kicker": "BILATERAL TRADE TARGET",
+        "title": "Target by 2030",
+        "prefix": "CAD $",
+        "value": 70,
+        "unit": "B",
+        "subtitle": "2030 bilateral trade target between India & Canada",
+        "badge": "TARGET · NOT CURRENT VOLUME",
+        "transitionIn": "flash",
+        "captionLines": [
+          "*2030* tak bilateral trade",
+          "*70 billion Canadian dollars*"
+        ],
+        "sfx": [
+          { "type": "whoosh", "offset": 0.0, "gain": 0.22 },
+          { "type": "chime", "offset": 4.4, "gain": 0.24 }
+        ]
+      },
+      {
+        "id": "beat_05_pivot",
+        "label": "IMPORTANT NOTE",
+        "start": 33.05,
+        "end": 36.50,
+        "layerType": "motion",
+        "motionType": "alert_card",
+        "kicker": "WAIT — KEY DISTINCTION",
+        "title": "Ek important baat samajhna zaroori hai",
+        "subtitle": "Deal headline ≠ officially active agreement",
+        "transitionIn": "fade",
+        "captionLines": [
+          "Lekin yahan ek *important baat*",
+          "samajhna *zaroori* hai"
+        ],
+        "sfx": [
+          { "type": "low_hit", "offset": 0.08, "gain": 0.26 }
+        ]
+      },
+      {
+        "id": "beat_06_clarification",
+        "label": "NOT IN FORCE YET",
+        "start": 36.50,
+        "end": 42.03,
+        "layerType": "motion",
+        "motionType": "comparison_card",
+        "kicker": "STATUS CHECK",
+        "title": "Negotiations ≠ Implemented",
+        "leftLabel": "NEGOTIATIONS",
+        "leftValue": "CONCLUDED",
+        "leftSub": "12 December 2026",
+        "rightLabel": "ENTRY INTO FORCE",
+        "rightValue": "PENDING",
+        "rightSub": "Not officially implemented yet",
+        "transitionIn": "cut",
+        "captionLines": [
+          "Negotiations complete ≠",
+          "*officially implemented*"
+        ],
+        "sfx": [
+          { "type": "whoosh", "offset": 0.0, "gain": 0.22 },
+          { "type": "pop", "offset": 2.9, "gain": 0.18 }
+        ]
+      },
+      {
+        "id": "beat_07_timeline",
+        "label": "ROADMAP",
+        "start": 42.03,
+        "end": 47.23,
+        "layerType": "motion",
+        "motionType": "flow_diagram",
+        "kicker": "OFFICIAL TIMELINE",
+        "title": "What Happens Next",
+        "nodes": [
+          { "label": "Negotiations Concluded", "sub": "12 DECEMBER 2026", "color": "#22C55E" },
+          { "label": "Formal Signing", "sub": "2027 TARGET", "color": "#FFB347" },
+          { "label": "Entry Into Force", "sub": "PENDING", "color": "#3882F6" }
+        ],
+        "transitionIn": "fade",
+        "captionLines": [
+          "Formal signing *baaki* hai",
+          "*2027* ka target rakha gaya hai"
+        ],
+        "sfx": [
+          { "type": "click", "offset": 0.35, "gain": 0.18 },
+          { "type": "pop", "offset": 2.75, "gain": 0.20 }
+        ]
+      },
+      {
+        "id": "beat_08_summary",
+        "label": "SUMMARY",
+        "start": 47.23,
+        "end": 53.49,
+        "layerType": "motion",
+        "motionType": "checklist_card",
+        "kicker": "AT A GLANCE",
+        "title": "Current CEPA Status",
+        "items": [
+          { "label": "Negotiations Concluded", "meta": "DONE · 12 DEC 2026", "status": "done" },
+          { "label": "Formal Signing", "meta": "TARGET · 2027", "status": "pending" },
+          { "label": "Entry Into Force", "meta": "PENDING", "status": "pending" }
+        ],
+        "transitionIn": "fade",
+        "captionLines": [
+          "Negotiations *complete* hain,",
+          "par agreement *force* mein nahi"
+        ],
+        "sfx": [
+          { "type": "click", "offset": 0.4, "gain": 0.18 },
+          { "type": "click", "offset": 2.6, "gain": 0.18 }
+        ]
+      },
+      {
+        "id": "beat_09_outro",
+        "label": "FOLLOW",
+        "start": 53.49,
+        "end": 60.604,
+        "layerType": "motion",
+        "motionType": "outro_card",
+        "transitionIn": "fade",
+        "captionLines": [
+          "Simple language mein updates —",
+          "follow karein *Headline Se Aage*"
+        ],
+        "sfx": [
+          { "type": "pop", "offset": 0.15, "gain": 0.18 },
+          { "type": "chime", "offset": 5.2, "gain": 0.24 }
+        ]
+      }
+    ],
+    "music": {
+      "enabled": true,
+      "source": "procedural_tech_bed",
+      "bpm": 102,
+      "volume": 0.18,
+      "duckUnderVoiceover": true
+    }
+  }
+}

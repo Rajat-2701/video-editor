@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DevShift — Build smarter. Code better. Work with AI.</title>
+    <link rel="icon" type="image/svg+xml" href="./brand/profile-icon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Geist:wght@600;700;800&family=Inter:wght@500;600;700;800;900&family=JetBrains+Mono:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./src/style.css" />
+  </head>
+  <body>
+    <div id="stage">
+      <!-- Layer 1: Background subtle editorial grid -->
+      <div id="bg-grid" aria-hidden="true"></div>
+
+      <!-- Layer 2: B-roll video, images, and authentic screen recordings -->
+      <div id="media-layer"></div>
+
+      <!-- Layer 3: Subtle gradient readability scrim -->
+      <div id="scrim-layer" aria-hidden="true"></div>
+
+      <!-- Layer 4: Modular SVG / CSS motion graphics & diagrams -->
+      <div id="motion-layer"></div>
+
+      <!-- Layer 4b: Reusable automatic YouTube Subscribe CTA (appended after narration) -->
+      <div id="subscribe-cta-layer" aria-hidden="true"></div>
+
+      <!-- Layer 5: Deterministic transition overlay -->
+      <div id="transition-layer" aria-hidden="true"></div>
+
+      <!-- Layer 6: Minimal editorial HUD -->
+      <div id="hud-layer">
+        <div id="brand-pill">
+          <span class="pill-dot"></span>
+          <span id="brand-name">DEVSHIFT</span>
+        </div>
+        <div id="scene-tag"></div>
+      </div>
+
+      <!-- Layer 7: Word-level / phrase-level Hinglish captions (safe zone) -->
+      <div id="captions" aria-live="polite"></div>
+
+      <!-- Layer 8: Progress hairline -->
+      <div id="progress-track"><div id="progress-fill"></div></div>
+
+      <!-- Explicit missing-asset / manifest error surface -->
+      <div id="error-banner" hidden></div>
+
+      <!-- Interactive preview controls (hidden automatically with ?render=1) -->
+      <div id="controls">
+        <button id="play-btn" type="button">Play</button>
+        <input id="scrub" type="range" min="0" max="10" step="0.033" value="0" />
+        <span id="time-label">0.00s / 0.00s</span>
+      </div>
+    </div>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>

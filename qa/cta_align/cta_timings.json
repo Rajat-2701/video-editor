@@ -1,0 +1,188 @@
+{
+  "title": "DevShift Standard CTA",
+  "brand": "DevShift",
+  "voice": "ElevenLabs Bunty",
+  "voiceId": "FZkK3TvQ0pjyDmT8fzIW",
+  "masterSource": "/Users/rajatchugh/Documents/video-editor/assets/voiceover/devshift_standard_cta_bunty.mp3",
+  "masterSourceSha256": "bd4b379b06bbb73ec79345717d84d017216aaa26dd7d6b3bfb5ae26d21270b70",
+  "originalUnchanged": true,
+  "alignmentEngine": "faster-whisper (small, lang=hi)",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "totalDuration": 5.329,
+  "transcript": "Aise hi aur videos ke liye DevShift ko subscribe karein. Bell icon dabana na bhulein.",
+  "alignmentStats": {
+    "wordCount": 15,
+    "missingTimestampsSkipped": 0,
+    "clampedToDuration": 0,
+    "monotonicAdjustments": 0,
+    "avgProbability": 0.6859,
+    "minProbability": 0.0192,
+    "lowConfidenceCount": 6,
+    "lowConfidenceWords": [
+      {
+        "index": 0,
+        "text": "Aise",
+        "start": 0.0,
+        "probability": 0.1774
+      },
+      {
+        "index": 6,
+        "text": "DevShift",
+        "start": 1.56,
+        "probability": 0.5372
+      },
+      {
+        "index": 9,
+        "text": "karein",
+        "start": 2.76,
+        "probability": 0.5501
+      },
+      {
+        "index": 10,
+        "text": "Bell",
+        "start": 3.44,
+        "probability": 0.0192
+      },
+      {
+        "index": 12,
+        "text": "dabana",
+        "start": 4.06,
+        "probability": 0.4909
+      },
+      {
+        "index": 14,
+        "text": "bhulein",
+        "start": 4.68,
+        "probability": 0.3877
+      }
+    ],
+    "monotonicVerified": true,
+    "withinDurationVerified": true
+  },
+  "warnings": [],
+  "scenes": [],
+  "words": [
+    {
+      "index": 0,
+      "text": "Aise",
+      "raw": "Aise",
+      "start": 0.0,
+      "end": 0.34,
+      "probability": 0.1774
+    },
+    {
+      "index": 1,
+      "text": "hi",
+      "raw": "hi",
+      "start": 0.34,
+      "end": 0.5,
+      "probability": 0.9252
+    },
+    {
+      "index": 2,
+      "text": "aur",
+      "raw": "aur",
+      "start": 0.5,
+      "end": 0.76,
+      "probability": 0.9587
+    },
+    {
+      "index": 3,
+      "text": "videos",
+      "raw": "videos",
+      "start": 0.76,
+      "end": 1.04,
+      "probability": 0.9544
+    },
+    {
+      "index": 4,
+      "text": "ke",
+      "raw": "ke",
+      "start": 1.04,
+      "end": 1.32,
+      "probability": 0.9737
+    },
+    {
+      "index": 5,
+      "text": "liye",
+      "raw": "liye",
+      "start": 1.32,
+      "end": 1.56,
+      "probability": 0.9922
+    },
+    {
+      "index": 6,
+      "text": "DevShift",
+      "raw": "DevShift",
+      "start": 1.56,
+      "end": 2.26,
+      "probability": 0.5372
+    },
+    {
+      "index": 7,
+      "text": "ko",
+      "raw": "ko",
+      "start": 2.26,
+      "end": 2.38,
+      "probability": 0.9559
+    },
+    {
+      "index": 8,
+      "text": "subscribe",
+      "raw": "subscribe",
+      "start": 2.38,
+      "end": 2.76,
+      "probability": 0.7719
+    },
+    {
+      "index": 9,
+      "text": "karein",
+      "raw": "karein.",
+      "start": 2.76,
+      "end": 3.26,
+      "probability": 0.5501
+    },
+    {
+      "index": 10,
+      "text": "Bell",
+      "raw": "Bell",
+      "start": 3.44,
+      "end": 3.8,
+      "probability": 0.0192
+    },
+    {
+      "index": 11,
+      "text": "icon",
+      "raw": "icon",
+      "start": 3.8,
+      "end": 4.06,
+      "probability": 0.9001
+    },
+    {
+      "index": 12,
+      "text": "dabana",
+      "raw": "dabana",
+      "start": 4.06,
+      "end": 4.48,
+      "probability": 0.4909
+    },
+    {
+      "index": 13,
+      "text": "na",
+      "raw": "na",
+      "start": 4.48,
+      "end": 4.68,
+      "probability": 0.6933
+    },
+    {
+      "index": 14,
+      "text": "bhulein",
+      "raw": "bhulein.",
+      "start": 4.68,
+      "end": 5.08,
+      "probability": 0.3877
+    }
+  ]
+}

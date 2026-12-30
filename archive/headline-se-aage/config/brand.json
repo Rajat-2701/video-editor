@@ -1,0 +1,45 @@
+{
+  "name": "Headline Se Aage",
+  "displayName": "HEADLINE SE AAGE",
+  "slug": "headline-se-aage",
+  "tagline": "News. Facts. Context.",
+  "hinglishPositioning": "News, facts aur duniya ke important topics — simple language mein.",
+  "contentPositioning": "A modern educational and explainer channel covering Indian history, current affairs, global developments, science, technology, AI and interesting facts.",
+  "language": "Natural Hinglish narration.",
+  "visualIdentity": "Modern, clean, editorial, credible and informative. Faceless documentary/explainer style.",
+  "cta": {
+    "badge": "FOLLOW HEADLINE SE AAGE",
+    "spoken": "follow karein Headline Se Aage",
+    "captionLines": [
+      "Simple language mein updates —",
+      "follow karein *Headline Se Aage*"
+    ]
+  },
+  "format": {
+    "aspectRatio": "9:16",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "codec": "h264",
+    "audioCodec": "aac",
+    "targetLufs": -14,
+    "targetDurationSec": [45, 60]
+  },
+  "voiceover": {
+    "provider": "elevenlabs",
+    "voiceName": "Bunty",
+    "voiceId": "FZkK3TvQ0pjyDmT8fzIW",
+    "neverFallbackToOtherTts": true
+  },
+  "palette": {
+    "bg": "#0F172A",
+    "surface": "#1E293B",
+    "border": "#334155",
+    "text": "#F8FAFC",
+    "muted": "#94A3B8",
+    "gold": "#FFB347",
+    "blue": "#3882F6",
+    "green": "#22C55E"
+  },
+  "previousName": "Rajat Builds"
+}

@@ -1,0 +1,922 @@
+{
+  "title": "AI Won't Replace Developers — But It Will Change How We Code",
+  "brand": "DevShift",
+  "voice": "ElevenLabs Bunty",
+  "voiceId": "FZkK3TvQ0pjyDmT8fzIW",
+  "masterSource": "/Users/rajatchugh/Documents/video-editor/assets/voiceover/devshift_ep01_bunty.mp3",
+  "masterSourceSha256": "57b7be6ab06d482f091b1f0c944c520ef418def7623a7a86ddb29eba49d9c230",
+  "originalUnchanged": true,
+  "alignmentEngine": "faster-whisper (small, lang=hi)",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "totalDuration": 40.9861,
+  "transcript": "AI se developers ki jobs khatam nahi ho rahi. Lekin AI use karne wale developers ka advantage zaroor badh raha hai. Aaj AI searf questions answer nahi karta. It can understand code, find bugs, suggest fixes, and even help build complete features. Lekin ek problem hai. AI-generated code hameshya correct ya secure nahi hota. Isliye developer ki value searf code likhne mein nahi. Balki code ko sumajne, review karne aur sahi decisions lehne mein hai. Future on developers ka hai, jo AI ko blindly follow nahi karte. Balki smartly use karte hai. Welcome to DevShift. Build smarter. Code better. Work with AI.",
+  "alignmentStats": {
+    "wordCount": 103,
+    "missingTimestampsSkipped": 0,
+    "clampedToDuration": 0,
+    "monotonicAdjustments": 0,
+    "avgProbability": 0.8129,
+    "minProbability": 0.0038,
+    "lowConfidenceCount": 11,
+    "lowConfidenceWords": [
+      {
+        "index": 0,
+        "text": "AI",
+        "start": 0.0,
+        "probability": 0.0074
+      },
+      {
+        "index": 1,
+        "text": "se",
+        "start": 0.26,
+        "probability": 0.0038
+      },
+      {
+        "index": 17,
+        "text": "zaroor",
+        "start": 5.62,
+        "probability": 0.5214
+      },
+      {
+        "index": 18,
+        "text": "badh",
+        "start": 6.4,
+        "probability": 0.2546
+      },
+      {
+        "index": 23,
+        "text": "searf",
+        "start": 8.18,
+        "probability": 0.417
+      },
+      {
+        "index": 49,
+        "text": "hameshya",
+        "start": 19.6,
+        "probability": 0.3651
+      },
+      {
+        "index": 62,
+        "text": "mein",
+        "start": 24.56,
+        "probability": 0.1894
+      },
+      {
+        "index": 64,
+        "text": "Balki",
+        "start": 25.24,
+        "probability": 0.598
+      },
+      {
+        "index": 76,
+        "text": "Future",
+        "start": 29.38,
+        "probability": 0.2205
+      },
+      {
+        "index": 77,
+        "text": "on",
+        "start": 30.18,
+        "probability": 0.243
+      },
+      {
+        "index": 92,
+        "text": "hai",
+        "start": 35.36,
+        "probability": 0.2942
+      }
+    ],
+    "monotonicVerified": true,
+    "withinDurationVerified": true
+  },
+  "warnings": [],
+  "scenes": [],
+  "words": [
+    {
+      "index": 0,
+      "text": "AI",
+      "raw": "AI",
+      "start": 0.0,
+      "end": 0.26,
+      "probability": 0.0074
+    },
+    {
+      "index": 1,
+      "text": "se",
+      "raw": "se",
+      "start": 0.26,
+      "end": 0.48,
+      "probability": 0.0038
+    },
+    {
+      "index": 2,
+      "text": "developers",
+      "raw": "developers",
+      "start": 0.48,
+      "end": 0.84,
+      "probability": 0.8834
+    },
+    {
+      "index": 3,
+      "text": "ki",
+      "raw": "ki",
+      "start": 0.84,
+      "end": 1.2,
+      "probability": 0.7531
+    },
+    {
+      "index": 4,
+      "text": "jobs",
+      "raw": "jobs",
+      "start": 1.2,
+      "end": 1.42,
+      "probability": 0.9806
+    },
+    {
+      "index": 5,
+      "text": "khatam",
+      "raw": "khatam",
+      "start": 1.42,
+      "end": 1.86,
+      "probability": 0.7526
+    },
+    {
+      "index": 6,
+      "text": "nahi",
+      "raw": "nahi",
+      "start": 1.86,
+      "end": 2.1,
+      "probability": 0.9536
+    },
+    {
+      "index": 7,
+      "text": "ho",
+      "raw": "ho",
+      "start": 2.1,
+      "end": 2.26,
+      "probability": 0.694
+    },
+    {
+      "index": 8,
+      "text": "rahi",
+      "raw": "rahi.",
+      "start": 2.26,
+      "end": 2.5,
+      "probability": 0.6879
+    },
+    {
+      "index": 9,
+      "text": "Lekin",
+      "raw": "Lekin",
+      "start": 2.92,
+      "end": 3.34,
+      "probability": 0.7759
+    },
+    {
+      "index": 10,
+      "text": "AI",
+      "raw": "AI",
+      "start": 3.34,
+      "end": 3.72,
+      "probability": 0.8835
+    },
+    {
+      "index": 11,
+      "text": "use",
+      "raw": "use",
+      "start": 3.72,
+      "end": 4.0,
+      "probability": 0.7073
+    },
+    {
+      "index": 12,
+      "text": "karne",
+      "raw": "karne",
+      "start": 4.0,
+      "end": 4.28,
+      "probability": 0.7713
+    },
+    {
+      "index": 13,
+      "text": "wale",
+      "raw": "wale",
+      "start": 4.28,
+      "end": 4.48,
+      "probability": 0.7054
+    },
+    {
+      "index": 14,
+      "text": "developers",
+      "raw": "developers",
+      "start": 4.48,
+      "end": 4.9,
+      "probability": 0.9823
+    },
+    {
+      "index": 15,
+      "text": "ka",
+      "raw": "ka",
+      "start": 4.9,
+      "end": 5.18,
+      "probability": 0.9779
+    },
+    {
+      "index": 16,
+      "text": "advantage",
+      "raw": "advantage",
+      "start": 5.18,
+      "end": 5.62,
+      "probability": 0.7543
+    },
+    {
+      "index": 17,
+      "text": "zaroor",
+      "raw": "zaroor",
+      "start": 5.62,
+      "end": 6.4,
+      "probability": 0.5214
+    },
+    {
+      "index": 18,
+      "text": "badh",
+      "raw": "badh",
+      "start": 6.4,
+      "end": 6.6,
+      "probability": 0.2546
+    },
+    {
+      "index": 19,
+      "text": "raha",
+      "raw": "raha",
+      "start": 6.6,
+      "end": 6.76,
+      "probability": 0.6589
+    },
+    {
+      "index": 20,
+      "text": "hai",
+      "raw": "hai.",
+      "start": 6.76,
+      "end": 6.96,
+      "probability": 0.8225
+    },
+    {
+      "index": 21,
+      "text": "Aaj",
+      "raw": "Aaj",
+      "start": 7.54,
+      "end": 7.88,
+      "probability": 0.8717
+    },
+    {
+      "index": 22,
+      "text": "AI",
+      "raw": "AI",
+      "start": 7.88,
+      "end": 8.18,
+      "probability": 0.9799
+    },
+    {
+      "index": 23,
+      "text": "searf",
+      "raw": "searf",
+      "start": 8.18,
+      "end": 8.54,
+      "probability": 0.417
+    },
+    {
+      "index": 24,
+      "text": "questions",
+      "raw": "questions",
+      "start": 8.54,
+      "end": 8.86,
+      "probability": 0.9209
+    },
+    {
+      "index": 25,
+      "text": "answer",
+      "raw": "answer",
+      "start": 8.86,
+      "end": 9.22,
+      "probability": 0.8785
+    },
+    {
+      "index": 26,
+      "text": "nahi",
+      "raw": "nahi",
+      "start": 9.22,
+      "end": 9.48,
+      "probability": 0.9882
+    },
+    {
+      "index": 27,
+      "text": "karta",
+      "raw": "karta.",
+      "start": 9.48,
+      "end": 9.72,
+      "probability": 0.7286
+    },
+    {
+      "index": 28,
+      "text": "It",
+      "raw": "It",
+      "start": 10.26,
+      "end": 10.4,
+      "probability": 0.8622
+    },
+    {
+      "index": 29,
+      "text": "can",
+      "raw": "can",
+      "start": 10.4,
+      "end": 10.54,
+      "probability": 0.9937
+    },
+    {
+      "index": 30,
+      "text": "understand",
+      "raw": "understand",
+      "start": 10.54,
+      "end": 10.98,
+      "probability": 0.9839
+    },
+    {
+      "index": 31,
+      "text": "code",
+      "raw": "code,",
+      "start": 10.98,
+      "end": 11.38,
+      "probability": 0.9727
+    },
+    {
+      "index": 32,
+      "text": "find",
+      "raw": "find",
+      "start": 11.82,
+      "end": 11.98,
+      "probability": 0.887
+    },
+    {
+      "index": 33,
+      "text": "bugs",
+      "raw": "bugs,",
+      "start": 11.98,
+      "end": 12.44,
+      "probability": 0.9906
+    },
+    {
+      "index": 34,
+      "text": "suggest",
+      "raw": "suggest",
+      "start": 12.8,
+      "end": 12.98,
+      "probability": 0.9474
+    },
+    {
+      "index": 35,
+      "text": "fixes",
+      "raw": "fixes,",
+      "start": 12.98,
+      "end": 13.48,
+      "probability": 0.9864
+    },
+    {
+      "index": 36,
+      "text": "and",
+      "raw": "and",
+      "start": 13.92,
+      "end": 14.02,
+      "probability": 0.8808
+    },
+    {
+      "index": 37,
+      "text": "even",
+      "raw": "even",
+      "start": 14.02,
+      "end": 14.34,
+      "probability": 0.9861
+    },
+    {
+      "index": 38,
+      "text": "help",
+      "raw": "help",
+      "start": 14.34,
+      "end": 14.6,
+      "probability": 0.9728
+    },
+    {
+      "index": 39,
+      "text": "build",
+      "raw": "build",
+      "start": 14.6,
+      "end": 14.88,
+      "probability": 0.9022
+    },
+    {
+      "index": 40,
+      "text": "complete",
+      "raw": "complete",
+      "start": 14.88,
+      "end": 15.36,
+      "probability": 0.9884
+    },
+    {
+      "index": 41,
+      "text": "features",
+      "raw": "features.",
+      "start": 15.36,
+      "end": 15.92,
+      "probability": 0.9727
+    },
+    {
+      "index": 42,
+      "text": "Lekin",
+      "raw": "Lekin",
+      "start": 16.46,
+      "end": 16.98,
+      "probability": 0.9681
+    },
+    {
+      "index": 43,
+      "text": "ek",
+      "raw": "ek",
+      "start": 16.98,
+      "end": 17.34,
+      "probability": 0.7567
+    },
+    {
+      "index": 44,
+      "text": "problem",
+      "raw": "problem",
+      "start": 17.34,
+      "end": 17.7,
+      "probability": 0.9715
+    },
+    {
+      "index": 45,
+      "text": "hai",
+      "raw": "hai.",
+      "start": 17.7,
+      "end": 17.92,
+      "probability": 0.9364
+    },
+    {
+      "index": 46,
+      "text": "AI",
+      "raw": "AI",
+      "start": 18.42,
+      "end": 18.74,
+      "probability": 0.9879
+    },
+    {
+      "index": 47,
+      "text": "generated",
+      "raw": "-generated",
+      "start": 18.74,
+      "end": 19.26,
+      "probability": 0.6711
+    },
+    {
+      "index": 48,
+      "text": "code",
+      "raw": "code",
+      "start": 19.26,
+      "end": 19.6,
+      "probability": 0.967
+    },
+    {
+      "index": 49,
+      "text": "hameshya",
+      "raw": "hameshya",
+      "start": 19.6,
+      "end": 20.14,
+      "probability": 0.3651
+    },
+    {
+      "index": 50,
+      "text": "correct",
+      "raw": "correct",
+      "start": 20.14,
+      "end": 20.48,
+      "probability": 0.9176
+    },
+    {
+      "index": 51,
+      "text": "ya",
+      "raw": "ya",
+      "start": 20.48,
+      "end": 20.82,
+      "probability": 0.7632
+    },
+    {
+      "index": 52,
+      "text": "secure",
+      "raw": "secure",
+      "start": 20.82,
+      "end": 21.14,
+      "probability": 0.933
+    },
+    {
+      "index": 53,
+      "text": "nahi",
+      "raw": "nahi",
+      "start": 21.14,
+      "end": 21.5,
+      "probability": 0.9904
+    },
+    {
+      "index": 54,
+      "text": "hota",
+      "raw": "hota.",
+      "start": 21.5,
+      "end": 21.78,
+      "probability": 0.7395
+    },
+    {
+      "index": 55,
+      "text": "Isliye",
+      "raw": "Isliye",
+      "start": 22.24,
+      "end": 22.6,
+      "probability": 0.7135
+    },
+    {
+      "index": 56,
+      "text": "developer",
+      "raw": "developer",
+      "start": 22.6,
+      "end": 22.9,
+      "probability": 0.9358
+    },
+    {
+      "index": 57,
+      "text": "ki",
+      "raw": "ki",
+      "start": 22.9,
+      "end": 23.22,
+      "probability": 0.964
+    },
+    {
+      "index": 58,
+      "text": "value",
+      "raw": "value",
+      "start": 23.22,
+      "end": 23.5,
+      "probability": 0.9712
+    },
+    {
+      "index": 59,
+      "text": "searf",
+      "raw": "searf",
+      "start": 23.5,
+      "end": 23.98,
+      "probability": 0.8276
+    },
+    {
+      "index": 60,
+      "text": "code",
+      "raw": "code",
+      "start": 23.98,
+      "end": 24.26,
+      "probability": 0.9792
+    },
+    {
+      "index": 61,
+      "text": "likhne",
+      "raw": "likhne",
+      "start": 24.26,
+      "end": 24.56,
+      "probability": 0.9028
+    },
+    {
+      "index": 62,
+      "text": "mein",
+      "raw": "mein",
+      "start": 24.56,
+      "end": 24.66,
+      "probability": 0.1894
+    },
+    {
+      "index": 63,
+      "text": "nahi",
+      "raw": "nahi.",
+      "start": 24.66,
+      "end": 24.94,
+      "probability": 0.9678
+    },
+    {
+      "index": 64,
+      "text": "Balki",
+      "raw": "Balki",
+      "start": 25.24,
+      "end": 25.54,
+      "probability": 0.598
+    },
+    {
+      "index": 65,
+      "text": "code",
+      "raw": "code",
+      "start": 25.54,
+      "end": 25.8,
+      "probability": 0.984
+    },
+    {
+      "index": 66,
+      "text": "ko",
+      "raw": "ko",
+      "start": 25.8,
+      "end": 25.94,
+      "probability": 0.9769
+    },
+    {
+      "index": 67,
+      "text": "sumajne",
+      "raw": "sumajne,",
+      "start": 25.94,
+      "end": 26.46,
+      "probability": 0.6695
+    },
+    {
+      "index": 68,
+      "text": "review",
+      "raw": "review",
+      "start": 26.84,
+      "end": 27.1,
+      "probability": 0.7914
+    },
+    {
+      "index": 69,
+      "text": "karne",
+      "raw": "karne",
+      "start": 27.1,
+      "end": 27.54,
+      "probability": 0.8969
+    },
+    {
+      "index": 70,
+      "text": "aur",
+      "raw": "aur",
+      "start": 27.54,
+      "end": 27.94,
+      "probability": 0.926
+    },
+    {
+      "index": 71,
+      "text": "sahi",
+      "raw": "sahi",
+      "start": 27.94,
+      "end": 28.32,
+      "probability": 0.6631
+    },
+    {
+      "index": 72,
+      "text": "decisions",
+      "raw": "decisions",
+      "start": 28.32,
+      "end": 28.74,
+      "probability": 0.9578
+    },
+    {
+      "index": 73,
+      "text": "lehne",
+      "raw": "lehne",
+      "start": 28.74,
+      "end": 29.12,
+      "probability": 0.6175
+    },
+    {
+      "index": 74,
+      "text": "mein",
+      "raw": "mein",
+      "start": 29.12,
+      "end": 29.26,
+      "probability": 0.7477
+    },
+    {
+      "index": 75,
+      "text": "hai",
+      "raw": "hai.",
+      "start": 29.26,
+      "end": 29.38,
+      "probability": 0.9086
+    },
+    {
+      "index": 76,
+      "text": "Future",
+      "raw": "Future",
+      "start": 29.38,
+      "end": 30.18,
+      "probability": 0.2205
+    },
+    {
+      "index": 77,
+      "text": "on",
+      "raw": "on",
+      "start": 30.18,
+      "end": 30.52,
+      "probability": 0.243
+    },
+    {
+      "index": 78,
+      "text": "developers",
+      "raw": "developers",
+      "start": 30.52,
+      "end": 30.96,
+      "probability": 0.764
+    },
+    {
+      "index": 79,
+      "text": "ka",
+      "raw": "ka",
+      "start": 30.96,
+      "end": 31.2,
+      "probability": 0.8037
+    },
+    {
+      "index": 80,
+      "text": "hai",
+      "raw": "hai,",
+      "start": 31.2,
+      "end": 31.38,
+      "probability": 0.9519
+    },
+    {
+      "index": 81,
+      "text": "jo",
+      "raw": "jo",
+      "start": 31.64,
+      "end": 31.7,
+      "probability": 0.6387
+    },
+    {
+      "index": 82,
+      "text": "AI",
+      "raw": "AI",
+      "start": 31.7,
+      "end": 32.0,
+      "probability": 0.9488
+    },
+    {
+      "index": 83,
+      "text": "ko",
+      "raw": "ko",
+      "start": 32.0,
+      "end": 32.24,
+      "probability": 0.9806
+    },
+    {
+      "index": 84,
+      "text": "blindly",
+      "raw": "blindly",
+      "start": 32.24,
+      "end": 32.64,
+      "probability": 0.9624
+    },
+    {
+      "index": 85,
+      "text": "follow",
+      "raw": "follow",
+      "start": 32.64,
+      "end": 33.1,
+      "probability": 0.9495
+    },
+    {
+      "index": 86,
+      "text": "nahi",
+      "raw": "nahi",
+      "start": 33.1,
+      "end": 33.34,
+      "probability": 0.7652
+    },
+    {
+      "index": 87,
+      "text": "karte",
+      "raw": "karte.",
+      "start": 33.34,
+      "end": 33.62,
+      "probability": 0.6741
+    },
+    {
+      "index": 88,
+      "text": "Balki",
+      "raw": "Balki",
+      "start": 33.92,
+      "end": 34.28,
+      "probability": 0.6215
+    },
+    {
+      "index": 89,
+      "text": "smartly",
+      "raw": "smartly",
+      "start": 34.28,
+      "end": 34.88,
+      "probability": 0.9456
+    },
+    {
+      "index": 90,
+      "text": "use",
+      "raw": "use",
+      "start": 34.88,
+      "end": 35.04,
+      "probability": 0.968
+    },
+    {
+      "index": 91,
+      "text": "karte",
+      "raw": "karte",
+      "start": 35.04,
+      "end": 35.36,
+      "probability": 0.8227
+    },
+    {
+      "index": 92,
+      "text": "hai",
+      "raw": "hai.",
+      "start": 35.36,
+      "end": 35.5,
+      "probability": 0.2942
+    },
+    {
+      "index": 93,
+      "text": "Welcome",
+      "raw": "Welcome",
+      "start": 35.94,
+      "end": 36.42,
+      "probability": 0.9344
+    },
+    {
+      "index": 94,
+      "text": "to",
+      "raw": "to",
+      "start": 36.42,
+      "end": 36.7,
+      "probability": 0.9822
+    },
+    {
+      "index": 95,
+      "text": "DevShift",
+      "raw": "DevShift.",
+      "start": 36.7,
+      "end": 37.32,
+      "probability": 0.7511
+    },
+    {
+      "index": 96,
+      "text": "Build",
+      "raw": "Build",
+      "start": 37.68,
+      "end": 37.96,
+      "probability": 0.9389
+    },
+    {
+      "index": 97,
+      "text": "smarter",
+      "raw": "smarter.",
+      "start": 37.96,
+      "end": 38.4,
+      "probability": 0.8823
+    },
+    {
+      "index": 98,
+      "text": "Code",
+      "raw": "Code",
+      "start": 38.86,
+      "end": 39.02,
+      "probability": 0.9412
+    },
+    {
+      "index": 99,
+      "text": "better",
+      "raw": "better.",
+      "start": 39.02,
+      "end": 39.32,
+      "probability": 0.9829
+    },
+    {
+      "index": 100,
+      "text": "Work",
+      "raw": "Work",
+      "start": 39.84,
+      "end": 39.98,
+      "probability": 0.9886
+    },
+    {
+      "index": 101,
+      "text": "with",
+      "raw": "with",
+      "start": 39.98,
+      "end": 40.26,
+      "probability": 0.9832
+    },
+    {
+      "index": 102,
+      "text": "AI",
+      "raw": "AI.",
+      "start": 40.26,
+      "end": 40.56,
+      "probability": 0.9879
+    }
+  ]
+}
