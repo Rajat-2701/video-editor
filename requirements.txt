@@ -1,0 +1,6 @@
+# Python 3.13. Direct dependencies of scripts/*.py.
+# Also needed: ffmpeg and ffprobe on PATH, and Google Chrome in /Applications
+# (render_video.py and qa_capture.py launch it from there).
+faster-whisper==1.2.1
+numpy==2.5.5
+playwright==1.66.1
